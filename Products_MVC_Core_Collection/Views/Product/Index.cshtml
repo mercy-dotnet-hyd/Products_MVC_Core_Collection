@@ -1,0 +1,22 @@
+﻿@model List<Product>
+<a href="/Product/Create">Add new product</a>
+<h1>All Products</h1>
+<table>
+    <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Price</th
+    </tr>
+    @foreach (var p in Model)
+    {
+        <tr>
+
+            <td>@p.Id</td>
+            <td>@p.Name</td>
+            <td>@p.Price</td>
+            <td><a href="/Product/Details/@p.Id">Details</a></td>
+            <td><a href="/Product/Edit/@p.Id">Edit</a></td>
+        <td><a href="/Product/Delete/@p.Id">Delete</a></td>
+    </tr>
+    }
+</table>

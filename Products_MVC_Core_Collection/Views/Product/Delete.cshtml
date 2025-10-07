@@ -1,0 +1,10 @@
+﻿@model Product
+<h2>Delete Product</h2>
+<p>Are you sure you want to delete
+    <b>@Model.Name</b>?
+</p>
+<form method="post">
+    <input type="hidden" name="Id" value="@Model.Id" />
+    <button type="submit" name="Delete">Yes, Delete</button>
+</form>
+<a href="/Product/Index">Back to List</a>
